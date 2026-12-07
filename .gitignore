@@ -4,6 +4,7 @@
 *.xhtml
 *.jpg
 *.jpeg
+*.png
 
 # Python cache
 __pycache__/
