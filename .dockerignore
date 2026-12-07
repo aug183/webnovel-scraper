@@ -1,0 +1,9 @@
+.git
+.gitignore
+__pycache__/
+*.pyc
+*.txt
+!requirements.txt
+*.xhtml
+*.jpg
+*.jpeg

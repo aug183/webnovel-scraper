@@ -1,0 +1,11 @@
+# Scraped output files
+*.txt
+!requirements.txt
+*.xhtml
+*.jpg
+*.jpeg
+
+# Python cache
+__pycache__/
+*.py[cod]
+.env
