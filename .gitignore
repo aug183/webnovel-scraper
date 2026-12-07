@@ -5,6 +5,7 @@
 *.jpg
 *.jpeg
 *.png
+*.epub
 
 # Python cache
 __pycache__/
